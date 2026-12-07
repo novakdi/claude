@@ -1,227 +1,431 @@
 {
-  "description": "Log of papers already sent to the user in literature digests for the pediatric AML/MDS bone marrow microenvironment / CODEX project. Before compiling a new digest, exclude any pmid or doi already listed here. After sending a new digest, append its papers to this file.",
-  "papers": [
-    {
-      "pmid": "41256395",
-      "doi": "10.1101/2025.09.27.678113",
-      "title": "High-Dimensional Spatiotemporal Single-Cell and 3D Atlas of the Bone Marrow Microenvironment during Leukemic Progression",
-      "sent_date": "2026-09-28"
-    },
-    {
-      "pmid": "41270905",
-      "doi": "10.1016/j.labinv.2025.104262",
-      "title": "Comparative Evaluation of Antibody-Oligonucleotide Conjugation Strategies for Multiplexed Imaging Applications",
-      "sent_date": "2026-09-28"
-    },
-    {
-      "pmid": "42592214",
-      "doi": "10.3389/fimmu.2026.1904684",
-      "title": "Deciphering Immunosuppressive Niches by Spatial Single-Cell Proteomics: Spatial Interaction Networks and Translational Opportunities",
-      "sent_date": "2026-09-28"
-    },
-    {
-      "pmid": "41567197",
-      "doi": "10.3389/fimmu.2025.1742654",
-      "title": "Roles of Immunosuppressive Myeloid States in Colorectal Cancer Checkpoint Inhibitor Non-Response: Single-Cell and Spatial Proteomics, and Reprogramming Approaches",
-      "sent_date": "2026-09-28"
-    },
-    {
-      "pmid": "42717353",
-      "doi": "10.1186/s12967-026-08835-2",
-      "title": "Tet2 Deficiency Drives Age-Related Heterogeneous Progression of Myeloid Neoplasms through Epigenetic-Immune Microenvironment Imbalance",
-      "sent_date": "2026-09-28"
-    },
-    {
-      "pmid": "42330053",
-      "doi": "10.1080/15384047.2026.2692184",
-      "title": "CD69 Blockade Restores the Bone Marrow Niche and Delays Leukemogenesis in a Mouse Model of TET2-Driven Chronic Myelomonocytic Leukemia",
-      "sent_date": "2026-09-28"
-    },
-    {
-      "pmid": "41905408",
-      "doi": "10.1016/j.jconrel.2026.114874",
-      "title": "Baiting-Enhanced Extravasation of Lipid Nanoparticles for Targeted Co-Delivery of Decitabine and siTNF-α to the Bone Marrow Niche in Leukemia Therapy",
-      "sent_date": "2026-09-28"
-    },
-    {
-      "pmid": "41961479",
-      "doi": "10.1096/fj.202503832RR",
-      "title": "Active Rac1-Mediated Bone Marrow Retention Enhances CD33 CAR-T Cell Efficacy Against CD33+ Leukemia Cells",
-      "sent_date": "2026-09-28"
-    },
-    {
-      "pmid": "42185691",
-      "doi": "10.1007/s44313-026-00141-6",
-      "title": "The Role of Impaired Bone Marrow Tregs in Hematopoietic Stem Cell Depletion for Pediatric Aplastic Anemia Probably Involves Immune Privilege",
-      "sent_date": "2026-09-28"
-    },
-    {
-      "pmid": "41514053",
-      "doi": "10.1038/s43018-025-01072-4",
-      "title": "A Single-Cell Atlas Characterizes Dysregulation of the Bone Marrow Immune Microenvironment Associated with Outcomes in Multiple Myeloma",
-      "sent_date": "2026-09-28"
-    },
-    {
-      "pmid": "42239259",
-      "doi": "10.64898/2026.05.15.725421",
-      "title": "Niche-level immune evasion in TP53-mutant AML residual disease revealed by spatial proteomics",
-      "sent_date": "2026-10-05"
-    },
-    {
-      "pmid": "41874448",
-      "doi": "10.1158/2159-8290.CD-25-0775",
-      "title": "Same-Slide Spatial Multiomics Integration with IN-DEPTH Reveals Tumor Virus-Linked Spatial Reorganization of the Tumor Microenvironment",
-      "sent_date": "2026-10-05"
-    },
-    {
-      "pmid": "42271039",
-      "doi": "10.1038/s41375-026-02994-3",
-      "title": "Loss of systemic anti-viral immunity and LMP1-driven suppressive myeloid tumour niches converge to shape the immunobiology of Epstein-Barr virus-positive diffuse large B-cell lymphoma",
-      "sent_date": "2026-10-05"
-    },
-    {
-      "pmid": "42637517",
-      "doi": "10.26508/lsa.202603746",
-      "title": "Single-cell chromatin profiling reveals relapse-related priming in pediatric acute myeloid leukemia",
-      "sent_date": "2026-10-05"
-    },
-    {
-      "pmid": "42830144",
-      "doi": "10.1016/j.canlet.2026.218866",
-      "title": "Reactive oxygen species define leukemia stem cell identity in pediatric acute myeloid leukemia",
-      "sent_date": "2026-10-05"
-    },
-    {
-      "pmid": "42233403",
-      "doi": "10.1182/blood.2025032588",
-      "title": "Therapeutic targeting of IL-17A-driven PTGS2/NLRP3 inflammasome activation in juvenile myelomonocytic leukemia",
-      "sent_date": "2026-10-05"
-    },
-    {
-      "pmid": "42360909",
-      "doi": "10.1182/blood.2026033125",
-      "title": "FGF18 mediates fibroblast-leukemia cross talk to promote acute myeloid leukemia progression",
-      "sent_date": "2026-10-05"
-    },
-    {
-      "pmid": "42657369",
-      "doi": "10.1515/jtim-2026-0048",
-      "title": "Bone marrow mesenchymal stem cells are functionally remodeled after complete remission of acute myeloid leukemia",
-      "sent_date": "2026-10-05"
-    },
-    {
-      "pmid": "42380663",
-      "doi": "10.1038/s41375-026-03029-7",
-      "title": "Spatial remodeling of bone marrow architecture defines tissue-state signatures of disease activity and therapeutic response in myelodysplastic neoplasms",
-      "sent_date": "2026-10-12"
-    },
-    {
-      "pmid": "42855473",
-      "doi": "10.1038/s41375-026-03164-1",
-      "title": "Mitochondria transfer via tunneling nanotubes drives macrophage immunosuppression and metabolic reprogramming in pediatric AML",
-      "sent_date": "2026-10-12"
-    },
-    {
-      "pmid": "42122217",
-      "doi": "10.3390/cancers18091423",
-      "title": "A Three-Gene Interferon Signature Predicts Sustained Complete Remission in Pediatric AML Patients",
-      "sent_date": "2026-10-12"
-    },
-    {
-      "pmid": "42836918",
-      "doi": "10.1186/s40348-026-00264-x",
-      "title": "Menin inhibition in pediatric UBTF-TD myelodysplastic syndrome: molecular rationale and clinical observation",
-      "sent_date": "2026-10-12"
-    },
-    {
-      "pmid": "42816584",
-      "doi": "10.1038/s41590-026-02668-3",
-      "title": "Prefibrotic bone marrow microenvironment is a hallmark of clonal hematopoiesis",
-      "sent_date": "2026-10-12"
-    },
-    {
-      "pmid": "42847991",
-      "doi": "10.1172/jci.insight.199771",
-      "title": "Latexin deletion in the bone marrow niche suppresses leukemia via LIFR downregulation and immune activation",
-      "sent_date": "2026-10-12"
-    },
-    {
-      "pmid": "42871763",
-      "doi": "10.1002/hem3.70498",
-      "title": "Immune and cellular determinants of response to HMA-venetoclax regimens in acute myeloid leukemia",
-      "sent_date": "2026-10-19"
-    },
-    {
-      "pmid": "42856304",
-      "doi": "10.64898/2026.09.30.755147",
-      "title": "Clonally Expanded CD8 T Cells in AML Adopt an NK-Like Program Distinct from Canonical Exhaustion",
-      "sent_date": "2026-10-19"
-    },
-    {
-      "pmid": "42883947",
-      "doi": "10.3390/ijms27198703",
-      "title": "Inflammatory Network Remodeling in AML Is Driven by Neutrophil-Centric Self-Amplifying Circuits",
-      "sent_date": "2026-10-19"
-    },
-    {
-      "pmid": "42882852",
-      "doi": "10.3390/cancers18193158",
-      "title": "Single-Cell and Multi-Omics Profiling of the Multiple Myeloma Immune Niche: From Bone Marrow Architecture and Metabolic Reprogramming to Immunotherapy Response",
-      "sent_date": "2026-10-19"
-    },
-    {
-      "pmid": "42876702",
-      "doi": "10.3389/fimmu.2026.1946638",
-      "title": "T cells form distinct spatially restricted immune responses in synovium of patients with psoriasis arthritis and rheumatoid arthritis",
-      "sent_date": "2026-10-19"
-    },
-    {
-      "pmid": "42782774",
-      "doi": "10.3390/cells15181674",
-      "title": "Targeting TGFBR1 with the Investigational Inhibitor TP-6379 Improves Hematopoiesis in Low-Risk MDS Ex Vivo",
-      "sent_date": "2026-10-19"
-    },
-    {
-      "pmid": "42439614",
-      "doi": "10.3390/cells15131137",
-      "title": "Inflammatory Signatures in MDS: The Missing Link Between Genetics, Microenvironment, and Therapy",
-      "sent_date": "2026-10-26"
-    },
-    {
-      "pmid": "42084223",
-      "doi": "10.1158/0008-5472.CAN-25-3699",
-      "title": "CellFuse Enables Multimodal Integration of Single-Cell and Spatial Proteomics Data for Systems-Level Analysis in Cancer",
-      "sent_date": "2026-10-26"
-    },
-    {
-      "pmid": "42957737",
-      "doi": "10.1038/s41467-026-78283-5",
-      "title": "Characterization of chemoresistant cell populations improves risk stratification and therapy prediction in pediatric acute myeloid leukemia",
-      "sent_date": "2026-11-02"
-    },
-    {
-      "pmid": "42848511",
-      "doi": "10.1016/j.celrep.2026.118083",
-      "title": "Sorafenib enhances graft-versus-leukemia activity through IL-18-mediated macrophage and NK cell crosstalk in FLT3-ITD acute myeloid leukemia",
-      "sent_date": "2026-11-02"
-    },
-    {
-      "pmid": "42895851",
-      "doi": "10.1016/j.celrep.2026.118157",
-      "title": "RUNX1-ETO oncoprotein levels determine the balance between endothelial reprogramming and pre-leukemic growth in a human ES cell model of AML",
-      "sent_date": "2026-11-02"
-    },
-    {
-      "pmid": "42957952",
-      "doi": "10.1007/978-1-0716-5591-7_7",
-      "title": "Intravital Imaging of Early AML Expansion in the Mouse Calvarial Bone Marrow",
-      "sent_date": "2026-11-09"
-    },
-    {
-      "pmid": "42998044",
-      "doi": "10.1002/ajh.70542",
-      "title": "Distinct Consequences of BCOR and BCORL1 Mutations in Myeloid Neoplasms and Bone Marrow Failure",
-      "sent_date": "2026-11-09"
-    }
-  ]
+ "description": "Log of papers already sent to the user in literature digests for the pediatric AML/MDS bone marrow microenvironment / CODEX project. Before compiling a new digest, exclude any pmid or doi already listed here. After sending a new digest, append its papers to this file.",
+ "papers": [
+  {
+   "pmid": "41256395",
+   "doi": "10.1101/2025.09.27.678113",
+   "title": "High-Dimensional Spatiotemporal Single-Cell and 3D Atlas of the Bone Marrow Microenvironment during Leukemic Progression",
+   "sent_date": "2026-09-28"
+  },
+  {
+   "pmid": "41270905",
+   "doi": "10.1016/j.labinv.2025.104262",
+   "title": "Comparative Evaluation of Antibody-Oligonucleotide Conjugation Strategies for Multiplexed Imaging Applications",
+   "sent_date": "2026-09-28"
+  },
+  {
+   "pmid": "42592214",
+   "doi": "10.3389/fimmu.2026.1904684",
+   "title": "Deciphering Immunosuppressive Niches by Spatial Single-Cell Proteomics: Spatial Interaction Networks and Translational Opportunities",
+   "sent_date": "2026-09-28"
+  },
+  {
+   "pmid": "41567197",
+   "doi": "10.3389/fimmu.2025.1742654",
+   "title": "Roles of Immunosuppressive Myeloid States in Colorectal Cancer Checkpoint Inhibitor Non-Response: Single-Cell and Spatial Proteomics, and Reprogramming Approaches",
+   "sent_date": "2026-09-28"
+  },
+  {
+   "pmid": "42717353",
+   "doi": "10.1186/s12967-026-08835-2",
+   "title": "Tet2 Deficiency Drives Age-Related Heterogeneous Progression of Myeloid Neoplasms through Epigenetic-Immune Microenvironment Imbalance",
+   "sent_date": "2026-09-28"
+  },
+  {
+   "pmid": "42330053",
+   "doi": "10.1080/15384047.2026.2692184",
+   "title": "CD69 Blockade Restores the Bone Marrow Niche and Delays Leukemogenesis in a Mouse Model of TET2-Driven Chronic Myelomonocytic Leukemia",
+   "sent_date": "2026-09-28"
+  },
+  {
+   "pmid": "41905408",
+   "doi": "10.1016/j.jconrel.2026.114874",
+   "title": "Baiting-Enhanced Extravasation of Lipid Nanoparticles for Targeted Co-Delivery of Decitabine and siTNF-α to the Bone Marrow Niche in Leukemia Therapy",
+   "sent_date": "2026-09-28"
+  },
+  {
+   "pmid": "41961479",
+   "doi": "10.1096/fj.202503832RR",
+   "title": "Active Rac1-Mediated Bone Marrow Retention Enhances CD33 CAR-T Cell Efficacy Against CD33+ Leukemia Cells",
+   "sent_date": "2026-09-28"
+  },
+  {
+   "pmid": "42185691",
+   "doi": "10.1007/s44313-026-00141-6",
+   "title": "The Role of Impaired Bone Marrow Tregs in Hematopoietic Stem Cell Depletion for Pediatric Aplastic Anemia Probably Involves Immune Privilege",
+   "sent_date": "2026-09-28"
+  },
+  {
+   "pmid": "41514053",
+   "doi": "10.1038/s43018-025-01072-4",
+   "title": "A Single-Cell Atlas Characterizes Dysregulation of the Bone Marrow Immune Microenvironment Associated with Outcomes in Multiple Myeloma",
+   "sent_date": "2026-09-28"
+  },
+  {
+   "pmid": "42239259",
+   "doi": "10.64898/2026.05.15.725421",
+   "title": "Niche-level immune evasion in TP53-mutant AML residual disease revealed by spatial proteomics",
+   "sent_date": "2026-10-05"
+  },
+  {
+   "pmid": "41874448",
+   "doi": "10.1158/2159-8290.CD-25-0775",
+   "title": "Same-Slide Spatial Multiomics Integration with IN-DEPTH Reveals Tumor Virus-Linked Spatial Reorganization of the Tumor Microenvironment",
+   "sent_date": "2026-10-05"
+  },
+  {
+   "pmid": "42271039",
+   "doi": "10.1038/s41375-026-02994-3",
+   "title": "Loss of systemic anti-viral immunity and LMP1-driven suppressive myeloid tumour niches converge to shape the immunobiology of Epstein-Barr virus-positive diffuse large B-cell lymphoma",
+   "sent_date": "2026-10-05"
+  },
+  {
+   "pmid": "42637517",
+   "doi": "10.26508/lsa.202603746",
+   "title": "Single-cell chromatin profiling reveals relapse-related priming in pediatric acute myeloid leukemia",
+   "sent_date": "2026-10-05"
+  },
+  {
+   "pmid": "42830144",
+   "doi": "10.1016/j.canlet.2026.218866",
+   "title": "Reactive oxygen species define leukemia stem cell identity in pediatric acute myeloid leukemia",
+   "sent_date": "2026-10-05"
+  },
+  {
+   "pmid": "42233403",
+   "doi": "10.1182/blood.2025032588",
+   "title": "Therapeutic targeting of IL-17A-driven PTGS2/NLRP3 inflammasome activation in juvenile myelomonocytic leukemia",
+   "sent_date": "2026-10-05"
+  },
+  {
+   "pmid": "42360909",
+   "doi": "10.1182/blood.2026033125",
+   "title": "FGF18 mediates fibroblast-leukemia cross talk to promote acute myeloid leukemia progression",
+   "sent_date": "2026-10-05"
+  },
+  {
+   "pmid": "42657369",
+   "doi": "10.1515/jtim-2026-0048",
+   "title": "Bone marrow mesenchymal stem cells are functionally remodeled after complete remission of acute myeloid leukemia",
+   "sent_date": "2026-10-05"
+  },
+  {
+   "pmid": "42380663",
+   "doi": "10.1038/s41375-026-03029-7",
+   "title": "Spatial remodeling of bone marrow architecture defines tissue-state signatures of disease activity and therapeutic response in myelodysplastic neoplasms",
+   "sent_date": "2026-10-12"
+  },
+  {
+   "pmid": "42855473",
+   "doi": "10.1038/s41375-026-03164-1",
+   "title": "Mitochondria transfer via tunneling nanotubes drives macrophage immunosuppression and metabolic reprogramming in pediatric AML",
+   "sent_date": "2026-10-12"
+  },
+  {
+   "pmid": "42122217",
+   "doi": "10.3390/cancers18091423",
+   "title": "A Three-Gene Interferon Signature Predicts Sustained Complete Remission in Pediatric AML Patients",
+   "sent_date": "2026-10-12"
+  },
+  {
+   "pmid": "42836918",
+   "doi": "10.1186/s40348-026-00264-x",
+   "title": "Menin inhibition in pediatric UBTF-TD myelodysplastic syndrome: molecular rationale and clinical observation",
+   "sent_date": "2026-10-12"
+  },
+  {
+   "pmid": "42816584",
+   "doi": "10.1038/s41590-026-02668-3",
+   "title": "Prefibrotic bone marrow microenvironment is a hallmark of clonal hematopoiesis",
+   "sent_date": "2026-10-12"
+  },
+  {
+   "pmid": "42847991",
+   "doi": "10.1172/jci.insight.199771",
+   "title": "Latexin deletion in the bone marrow niche suppresses leukemia via LIFR downregulation and immune activation",
+   "sent_date": "2026-10-12"
+  },
+  {
+   "pmid": "42871763",
+   "doi": "10.1002/hem3.70498",
+   "title": "Immune and cellular determinants of response to HMA-venetoclax regimens in acute myeloid leukemia",
+   "sent_date": "2026-10-19"
+  },
+  {
+   "pmid": "42856304",
+   "doi": "10.64898/2026.09.30.755147",
+   "title": "Clonally Expanded CD8 T Cells in AML Adopt an NK-Like Program Distinct from Canonical Exhaustion",
+   "sent_date": "2026-10-19"
+  },
+  {
+   "pmid": "42883947",
+   "doi": "10.3390/ijms27198703",
+   "title": "Inflammatory Network Remodeling in AML Is Driven by Neutrophil-Centric Self-Amplifying Circuits",
+   "sent_date": "2026-10-19"
+  },
+  {
+   "pmid": "42882852",
+   "doi": "10.3390/cancers18193158",
+   "title": "Single-Cell and Multi-Omics Profiling of the Multiple Myeloma Immune Niche: From Bone Marrow Architecture and Metabolic Reprogramming to Immunotherapy Response",
+   "sent_date": "2026-10-19"
+  },
+  {
+   "pmid": "42876702",
+   "doi": "10.3389/fimmu.2026.1946638",
+   "title": "T cells form distinct spatially restricted immune responses in synovium of patients with psoriasis arthritis and rheumatoid arthritis",
+   "sent_date": "2026-10-19"
+  },
+  {
+   "pmid": "42782774",
+   "doi": "10.3390/cells15181674",
+   "title": "Targeting TGFBR1 with the Investigational Inhibitor TP-6379 Improves Hematopoiesis in Low-Risk MDS Ex Vivo",
+   "sent_date": "2026-10-19"
+  },
+  {
+   "pmid": "42439614",
+   "doi": "10.3390/cells15131137",
+   "title": "Inflammatory Signatures in MDS: The Missing Link Between Genetics, Microenvironment, and Therapy",
+   "sent_date": "2026-10-26"
+  },
+  {
+   "pmid": "42084223",
+   "doi": "10.1158/0008-5472.CAN-25-3699",
+   "title": "CellFuse Enables Multimodal Integration of Single-Cell and Spatial Proteomics Data for Systems-Level Analysis in Cancer",
+   "sent_date": "2026-10-26"
+  },
+  {
+   "pmid": "42957737",
+   "doi": "10.1038/s41467-026-78283-5",
+   "title": "Characterization of chemoresistant cell populations improves risk stratification and therapy prediction in pediatric acute myeloid leukemia",
+   "sent_date": "2026-11-02"
+  },
+  {
+   "pmid": "42848511",
+   "doi": "10.1016/j.celrep.2026.118083",
+   "title": "Sorafenib enhances graft-versus-leukemia activity through IL-18-mediated macrophage and NK cell crosstalk in FLT3-ITD acute myeloid leukemia",
+   "sent_date": "2026-11-02"
+  },
+  {
+   "pmid": "42895851",
+   "doi": "10.1016/j.celrep.2026.118157",
+   "title": "RUNX1-ETO oncoprotein levels determine the balance between endothelial reprogramming and pre-leukemic growth in a human ES cell model of AML",
+   "sent_date": "2026-11-02"
+  },
+  {
+   "pmid": "42957952",
+   "doi": "10.1007/978-1-0716-5591-7_7",
+   "title": "Intravital Imaging of Early AML Expansion in the Mouse Calvarial Bone Marrow",
+   "sent_date": "2026-11-09"
+  },
+  {
+   "pmid": "42998044",
+   "doi": "10.1002/ajh.70542",
+   "title": "Distinct Consequences of BCOR and BCORL1 Mutations in Myeloid Neoplasms and Bone Marrow Failure",
+   "sent_date": "2026-11-09"
+  },
+  {
+   "pmid": "43003869",
+   "doi": "10.1038/s41375-026-03172-1",
+   "title": "Mesenchymal stromal cells drive immune escape in MDS and sAML through metabolic rewiring of NK cells",
+   "sent_date": "2026-11-16"
+  },
+  {
+   "pmid": "43001447",
+   "doi": "10.1111/bjh.70871",
+   "title": "Phagocytosis activity is retained by JMML macrophages and increased by CD47 inhibition",
+   "sent_date": "2026-11-16"
+  },
+  {
+   "pmid": "43022221",
+   "doi": "10.1016/j.isci.2026.118028",
+   "title": "Integrated multi-omics reveals methylation-linked biological heterogeneity in intermediate-risk pediatric acute myeloid leukemia",
+   "sent_date": "2026-11-16"
+  },
+  {
+   "pmid": "43017577",
+   "doi": "10.1002/hem3.70523",
+   "title": "Modulation of the RNA-sensing RIG/MAVS pathway bypasses resistance to hypomethylating agents in acute myeloid leukemia",
+   "sent_date": "2026-11-16"
+  },
+  {
+   "pmid": "43023442",
+   "doi": "10.2174/0115680096543389261110065041",
+   "title": "Two immune states in venetoclax-resistant AML: antigen-presentation silencing and checkpoint exhaustion",
+   "sent_date": "2026-11-16"
+  },
+  {
+   "pmid": "43026320",
+   "doi": "10.1038/s43018-026-01270-8",
+   "title": "The deep learning framework Hist2Prot infers single-cell spatial proteomics from histology to predict biomarkers and clinical outcomes",
+   "sent_date": "2026-11-16"
+  },
+  {
+   "pmid": "43026764",
+   "doi": "10.3390/cancers18213442",
+   "title": "A lymphoid-enriched spatial immune niche defines an immunotherapy-responsive state in hepatocellular carcinoma",
+   "sent_date": "2026-11-16"
+  },
+  {
+   "pmid": "42999117",
+   "doi": "10.64898/2026.10.08.757632",
+   "title": "Cellular proximity and conditional coordination in the colorectal and pancreatic tumor microenvironment: a patient-level analysis of multiplexed imaging",
+   "sent_date": "2026-11-16"
+  },
+  {
+   "pmid": "43004022",
+   "doi": "10.1007/s00277-026-07227-2",
+   "title": "Advances in CBFA2T3::GLIS2 fusion gene in pediatric acute myeloid leukemia: from molecular mechanisms to targeted therapeutic strategies",
+   "sent_date": "2026-11-16"
+  },
+  {
+   "pmid": "43031997",
+   "doi": "10.3389/fcell.2026.1897026",
+   "title": "AI-assisted single-cell transcriptomics defines immunosuppressive ecosystem states and CD274-centered communication networks in myelodysplastic syndrome",
+   "sent_date": "2026-11-16"
+  },
+  {
+   "pmid": "43099163",
+   "doi": "10.1038/s41592-026-03317-1",
+   "title": "Large-scale quantitative assessment of tissue preparation and staining conditions for robust multiplexed imaging of FFPE tissue samples",
+   "sent_date": "2026-11-30"
+  },
+  {
+   "pmid": "43105798",
+   "doi": "10.1016/j.mex.2026.104244",
+   "title": "Spatial transcriptomics for studying the tumor microenvironment and malignant cells in bone marrow samples",
+   "sent_date": "2026-11-30"
+  },
+  {
+   "pmid": "43042870",
+   "doi": "10.3791/73594",
+   "title": "Intravital microscopy-guided live-cell isolation for spatially resolved transcriptional analysis of leukemia-immune interactions",
+   "sent_date": "2026-11-30"
+  },
+  {
+   "pmid": "43076359",
+   "doi": "10.1002/1545-5017.70830",
+   "title": "From JMML to AML: clinical, genomic, and transcriptional determinants of transformation and outcome",
+   "sent_date": "2026-11-30"
+  },
+  {
+   "pmid": "43060137",
+   "doi": "10.21203/rs.3.rs-10568793/v1",
+   "title": "Targeting polyamine metabolism and eIF5A hypusination in pediatric acute myeloid leukemia",
+   "sent_date": "2026-11-30"
+  },
+  {
+   "pmid": "43082050",
+   "doi": "10.1002/1545-5017.70865",
+   "title": "Pre-emptive azacitidine for molecular relapse in pediatric AML: results of the AMoRe2017 trial",
+   "sent_date": "2026-11-30"
+  },
+  {
+   "pmid": "43104906",
+   "doi": "10.3389/fonc.2026.1957822",
+   "title": "Impact of KIT mutations on prognosis in pediatric acute myeloid leukemia with RUNX1::RUNX1T1 fusion: a systematic review and meta-analysis",
+   "sent_date": "2026-11-30"
+  },
+  {
+   "pmid": "43037953",
+   "doi": "10.1101/2025.11.01.686055",
+   "title": "Macrophage-secreted pyrimidine metabolites confer chemotherapy resistance in acute myeloid leukemia (AML)",
+   "sent_date": "2026-11-30"
+  },
+  {
+   "pmid": "43077286",
+   "doi": "10.1016/j.celrep.2026.118365",
+   "title": "Single-cell multiomics analysis reveals Cxcl12 enhancer inactivation in LepR-high MSCs driving niche dysfunction in murine myeloid malignancies",
+   "sent_date": "2026-11-30"
+  },
+  {
+   "pmid": "43085827",
+   "doi": "10.1136/jitc-2026-015408",
+   "title": "Harnessing the bone marrow stroma in acute myeloid leukemia: FAP-targeted costimulatory agonists potentiate T-cell bispecific antibody activity and preserve T-cell fitness",
+   "sent_date": "2026-11-30"
+  },
+  {
+   "pmid": "43060601",
+   "doi": "10.64898/2026.11.04.764360",
+   "title": "Response to azacitidine and the TIM-3 inhibitor, sabatolimab, in MDS and CMML is associated with distinct immune and antigen-presentation states",
+   "sent_date": "2026-11-30"
+  },
+  {
+   "pmid": "43035463",
+   "doi": "10.1038/s41419-026-09205-y",
+   "title": "SRSF2 mutations contribute to bone marrow immune microenvironment alterations",
+   "sent_date": "2026-11-30"
+  },
+  {
+   "pmid": "43053160",
+   "doi": "10.1186/s40364-026-01046-3",
+   "title": "The immune microenvironment in MDS-to-AML transformation: dynamic ecological remodeling and therapeutic implications",
+   "sent_date": "2026-11-30"
+  },
+  {
+   "pmid": "43129036",
+   "doi": "10.3389/fimmu.2026.1933245",
+   "title": "Spatial proteomics defines an immune signature with T-cell colocalization in bone marrow of pediatric aplastic anemia",
+   "sent_date": "2026-12-07"
+  },
+  {
+   "pmid": "43132033",
+   "doi": "10.1016/j.cels.2026.101789",
+   "title": "Fluoro-changing tags based on DNA strand displacement enable highly multiplexed protein imaging",
+   "sent_date": "2026-12-07"
+  },
+  {
+   "pmid": "43134268",
+   "doi": "10.64898/2026.11.24.768995",
+   "title": "Separating robust from fragile cell-type changes in spatial transcriptomics using screening label uncertainty to identify composition effects",
+   "sent_date": "2026-12-07"
+  },
+  {
+   "pmid": "43139703",
+   "doi": "10.1016/j.tips.2026.11.009",
+   "title": "Single-cell spatial pharmacobiology for precision oncology",
+   "sent_date": "2026-12-07"
+  },
+  {
+   "pmid": "43117483",
+   "doi": "10.1007/s12308-026-00735-0",
+   "title": "Proceedings of the 2025 SH/EAHP Workshop, Session 2: Infant acute myeloid leukemia including Down syndrome-related myeloid neoplasms",
+   "sent_date": "2026-12-07"
+  },
+  {
+   "pmid": "43134251",
+   "doi": "10.64898/2026.11.25.768846",
+   "title": "CD33-CAR iNKT cells overcome acute myeloid leukemia heterogeneity by activating CD8+ T cells and enhancing tumor immunogenicity",
+   "sent_date": "2026-12-07"
+  },
+  {
+   "pmid": "43132894",
+   "doi": "10.1038/s44321-026-00565-8",
+   "title": "N-acetylcysteine and vitamin E shift KRAS-mutant myeloproliferative disease toward T-lymphoid malignancy",
+   "sent_date": "2026-12-07"
+  },
+  {
+   "pmid": "43117830",
+   "doi": "10.1016/j.celrep.2026.118388",
+   "title": "PROCR-dependent glutathione production in bone marrow mesenchymal stromal cells confers venetoclax resistance in acute myeloid leukemia",
+   "sent_date": "2026-12-07"
+  },
+  {
+   "pmid": "43143179",
+   "doi": "10.1016/j.bcp.2026.118704",
+   "title": "The taurine-TauT (SLC6A6) axis in hematologic malignancies: established mechanisms in myeloid leukemia, evidence gaps in lymphoid disease, and therapeutic prospects",
+   "sent_date": "2026-12-07"
+  },
+  {
+   "pmid": "43123844",
+   "doi": "10.1182/blood.2026034104",
+   "title": "FGF23 beyond the kidney-bone axis: emerging roles in hematopoiesis and bone marrow niche biology",
+   "sent_date": "2026-12-07"
+  },
+  {
+   "pmid": "43130393",
+   "doi": "10.1111/ejh.70350",
+   "title": "Spliceosome mutations are associated with distinct immune regulatory networks in the bone marrow of low-risk myelodysplastic syndromes",
+   "sent_date": "2026-12-07"
+  }
+ ]
 }
