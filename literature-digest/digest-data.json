@@ -678,6 +678,160 @@
    ],
    "why": "A good background read that frames the open questions your spatial data can address.",
    "doi": "10.1186/s40364-026-01046-3"
+  },
+  "43129036": {
+   "j": "Front Immunol · Nov 2026",
+   "t": "Spatial proteomics defines an immune signature with T-cell colocalization in bone marrow of pediatric aplastic anemia",
+   "rel": 5,
+   "tag": "Original research · pediatric",
+   "sum": "Flow cytometry of blood and marrow plus spatial proteomics of marrow biopsies from children with aplastic anemia (AA) versus inherited bone marrow failure syndromes (IBMFS), from Leiden with Charite collaborators.",
+   "f": [
+    "Memory T cells and NK cells were reduced in blood but preserved or raised in the marrow of pediatric AA, suggesting redistribution into the marrow.",
+    "Absolute marrow lymphocyte numbers were similar in AA and IBMFS, but their spatial organization differed: AA showed lymphoid-enriched regions with T cells colocalized.",
+    "That pattern was rare in hypoplastic IBMFS despite shared marrow hypoplasia and local stress, so it appears specific to the immune-mediated disease process."
+   ],
+   "why": "The closest paper to your project this week: spatial proteomics on pediatric marrow. Its neighborhood/colocalization analysis is a direct template for pediatric MDS vs AML, and AA/IBMFS are the key differential diagnoses for hypoplastic pediatric MDS.",
+   "doi": "10.3389/fimmu.2026.1933245"
+  },
+  "43132033": {
+   "j": "Cell Syst · Dec 2026",
+   "t": "Fluoro-changing tags based on DNA strand displacement enable highly multiplexed protein imaging",
+   "rel": 3,
+   "tag": "Methods",
+   "sum": "FcTags are DNA-barcoded antibody probes whose fluorescent colour is switched between imaging rounds by toehold-mediated strand displacement, giving each probe a combinatorial colour code rather than one cycle per marker.",
+   "f": [
+    "F colours over N rounds yield F^N barcodes; the proof of concept built 27 tags from 3 channels across 3 rounds.",
+    "Colour switching was fast (mean 6.4 min) and efficient (97% +/- 1%) while preserving tissue integrity, validated in solution, on HeLa cells and on breast cancer tissue.",
+    "Applications showed CD4+ T cells interacting spatially with PIP+HER2+ tumour cells, and incomplete recovery after ionizing radiation in mouse retina."
+   ],
+   "why": "Shows where DNA-barcoded cyclic imaging (CODEX/PhenoCycler chemistry) is heading: combinatorial coding could cut the cycle count for large marrow panels.",
+   "doi": "10.1016/j.cels.2026.101789"
+  },
+  "43134268": {
+   "j": "bioRxiv · Nov 2026",
+   "t": "Separating robust from fragile cell-type changes in spatial transcriptomics using screening label uncertainty to identify composition effects",
+   "rel": 3,
+   "tag": "Preprint · methods",
+   "sum": "SLUICE, an R/Seurat workflow that stores a per-cell confidence margin and runner-up identity for every phenotype call, then tests whether group differences in cell-type composition survive label uncertainty. Demonstrated on Xenium Prime 5K data from six mice.",
+   "f": [
+    "Appropriate confidence thresholds differed almost sevenfold between two regions of the same tissue (0.17 vs 0.026), so a fixed cutoff does not transfer.",
+    "Single-gene driver checks caught mislabelled populations that margin-based filtering left in place, e.g. Csf3r-expressing myeloid cells called neutrophils.",
+    "Dropping the fragile panel reduced the number of categories whose group difference changed direction from five to two; major glial populations were stable throughout."
+   ],
+   "why": "Composition differences between patient groups are your core readout, and CODEX phenotype calls carry the same label uncertainty. Worth copying these robustness checks before linking cell frequencies to outcome.",
+   "doi": "10.64898/2026.11.24.768995"
+  },
+  "43139703": {
+   "j": "Trends Pharmacol Sci · Dec 2026",
+   "t": "Single-cell spatial pharmacobiology for precision oncology",
+   "rel": 2,
+   "tag": "Review",
+   "sum": "Review arguing that identical systemic drug exposure produces very different pharmacology in neighbouring cell populations, and that multiplexed imaging, spatial multi-omics and mass spectrometry imaging can now map drug distribution, target engagement and response inside intact tissue.",
+   "f": [
+    "Walks drug action from vascular delivery through to ecosystem remodeling, with spatial evidence for inadequate local exposure and failed target engagement.",
+    "Separates cell-intrinsic from ecosystem-mediated resistance and relates spatial immune organization to immunotherapy response.",
+    "Reviews computational and AI approaches for nominating interventions from spatial data."
+   ],
+   "why": "A conceptual frame for the therapy-response arm of your project: how to argue from spatial architecture to treatment effect.",
+   "doi": "10.1016/j.tips.2026.11.009"
+  },
+  "43117483": {
+   "j": "J Hematop · Dec 2026",
+   "t": "Proceedings of the 2025 SH/EAHP Workshop, Session 2: Infant acute myeloid leukemia including Down syndrome-related myeloid neoplasms",
+   "rel": 4,
+   "tag": "Review · pediatric",
+   "sum": "Hematopathology workshop proceedings built from 50 submitted cases of myeloid neoplasia in infants and young children, organized by entity.",
+   "f": [
+    "Covers myeloid leukemia of Down syndrome and transient abnormal myelopoiesis, and the pathologic and genetic pitfalls in diagnosing them.",
+    "Reviews non-Down-syndrome acute megakaryoblastic leukemias with CBFA2T3::GLIS2, KMT2A-r, NUP98-r, MNX1::ETV6 and HOX rearrangements, plus acute erythroblastic leukemia with NFIA rearrangements.",
+    "Ends with a framework for genetic testing and differential diagnosis of AML in infants and young children."
+   ],
+   "why": "Solid orientation in pediatric-specific AML entities. Several (AMKL, DS-related) come with marrow fibrosis and stromal change that your CODEX panel should be able to see.",
+   "doi": "10.1007/s12308-026-00735-0"
+  },
+  "43117830": {
+   "j": "Cell Rep · Dec 2026",
+   "t": "PROCR-dependent glutathione production in bone marrow mesenchymal stromal cells confers venetoclax resistance in acute myeloid leukemia",
+   "rel": 5,
+   "tag": "Original research · mouse",
+   "sum": "Mechanistic study showing that marrow mesenchymal stromal cells (BMSCs) protect AML cells from venetoclax by supplying glutathione, a non-cell-autonomous resistance mechanism.",
+   "f": [
+    "Co-culture with BMSCs blunted venetoclax-induced apoptosis; inhibiting stromal GCLC, or blocking GSH uptake by the AML cells, removed the protection, and exogenous GSH restored viability.",
+    "Venetoclax itself upregulated PROCR on BMSCs, activating PI3K-AKT-mTOR and driving GCLC transcription.",
+    "Conditional PROCR deletion in BMSCs reduced AKT phosphorylation and GSH, and impaired leukemia progression in vivo."
+   ],
+   "why": "A clean stroma-driven resistance axis with a mouse model. PROCR/GCLC are candidate markers for the stromal side of your panel, and a hypothesis your murine validation arm could test.",
+   "doi": "10.1016/j.celrep.2026.118388"
+  },
+  "43143179": {
+   "j": "Biochem Pharmacol · Dec 2026",
+   "t": "The taurine-TauT (SLC6A6) axis in hematologic malignancies: established mechanisms in myeloid leukemia, evidence gaps in lymphoid disease, and therapeutic prospects",
+   "rel": 4,
+   "tag": "Review",
+   "sum": "Critical review of taurine as a niche-derived metabolite that feeds myeloid leukemogenesis, carefully separating direct evidence from extrapolation.",
+   "f": [
+    "Marrow mesenchymal and osteolineage stroma express the taurine-synthesizing enzymes CDO1 and CSAD, while leukemia cells depend on TauT (SLC6A6) to import it; losing Slc6a6 or knocking down stromal Cdo1 impairs leukemic stem-cell function in murine AML and blast-crisis CML.",
+    "Taurine uptake acts through mTORC1 and glycolysis rather than mainly as an antioxidant, since pyruvate or constitutively active Rag GTPases rescue the phenotype.",
+    "TAUT is elevated in venetoclax-resistant AML and its inhibition synergizes with venetoclax on primary human AML in vitro, though current inhibitors do not engage the target in vivo; high SLC6A6 predicts poor AML prognosis."
+   ],
+   "why": "A concrete metabolic dependency running from stromal cell to blast, i.e. exactly the kind of interaction a spatial neighborhood can nominate and a mouse model can test.",
+   "doi": "10.1016/j.bcp.2026.118704"
+  },
+  "43134251": {
+   "j": "bioRxiv · Nov 2026",
+   "t": "CD33-CAR iNKT cells overcome acute myeloid leukemia heterogeneity by activating CD8+ T cells and enhancing tumor immunogenicity",
+   "rel": 3,
+   "tag": "Preprint",
+   "sum": "Preprint testing CD33-directed CAR invariant NKT cells against antigenically heterogeneous AML, in vitro, in vivo and on primary patient marrow.",
+   "f": [
+    "In mixed cultures of parental and CD33-knockout MOLM-14, CAR iNKT cells killed CD33+ cells but not CD33-negative cells on their own.",
+    "Adding conventional T cells, especially CD8+, produced strong T-cell activation and control of the CD33-knockout cells, i.e. antigen-spreading beyond the CAR target.",
+    "CAR iNKT cells raised HLA class I and II on antigen-negative blasts, and both effects reproduced in primary newly diagnosed AML marrow samples."
+   ],
+   "why": "CD33 is a pediatric AML target (gemtuzumab); if endogenous CD8+ T cells are the amplifier, their baseline marrow abundance and position is a spatial question.",
+   "doi": "10.64898/2026.11.25.768846"
+  },
+  "43132894": {
+   "j": "EMBO Mol Med · Dec 2026",
+   "t": "N-acetylcysteine and vitamin E shift KRAS-mutant myeloproliferative disease toward T-lymphoid malignancy",
+   "rel": 3,
+   "tag": "Original research · mouse",
+   "sum": "In Kras-G12D Mx1-Cre mice, two common antioxidant supplements redirected the lineage output of mutant hematopoietic stem and progenitor cells and changed which disease the mice developed.",
+   "f": [
+    "N-acetylcysteine and vitamin E shifted KRAS-G12D-driven disease from myeloproliferative neoplasm toward a T-ALL-like phenotype, with markedly enlarged thymi.",
+    "The shift came with expansion of cycling lymphoid-biased progenitors and raised ICN1 and MYC in the thymus.",
+    "Treatment increased the relative fitness of KRAS-G12D cells, i.e. an unanticipated risk rather than a protective effect."
+   ],
+   "why": "A caution for mouse work: antioxidants in drinking water or diet can change the disease you get in a RAS-driven model, which matters for JMML/pediatric MDS models.",
+   "doi": "10.1038/s44321-026-00565-8"
+  },
+  "43130393": {
+   "j": "Eur J Haematol · Dec 2026",
+   "t": "Spliceosome mutations are associated with distinct immune regulatory networks in the bone marrow of low-risk myelodysplastic syndromes",
+   "rel": 4,
+   "tag": "Original research",
+   "sum": "Flow cytometry of marrow immune populations in 27 low-risk MDS patients split by genotype (8 with isolated spliceosome mutations, mostly SF3B1; 19 with mixed mutational profiles) against 18 healthy marrow donors.",
+   "f": [
+    "Major T-cell and NK-cell frequencies were largely preserved across groups.",
+    "Mixed-mutation patients had significantly raised marrow FOXP3+ Treg frequencies; the spliceosome-mutant group did not show a comparable expansion and had a weaker rise in T-cell activation markers.",
+    "Marrow iNKT cells were significantly reduced in the spliceosome-mutant group versus healthy controls; the authors stress these are exploratory associations needing larger cohorts."
+   ],
+   "why": "Genotype-stratified marrow immune phenotyping in MDS, the comparison you will want to run spatially. Note how small the per-genotype groups get, which is a power lesson for your own design.",
+   "doi": "10.1111/ejh.70350"
+  },
+  "43123844": {
+   "j": "Blood · Nov 2026",
+   "t": "FGF23 beyond the kidney-bone axis: emerging roles in hematopoiesis and bone marrow niche biology",
+   "rel": 3,
+   "tag": "Review",
+   "sum": "Blood review repositioning the bone-derived hormone FGF23 from a phosphate/calcium regulator to a player in hematopoiesis, inflammation and niche biology.",
+   "f": [
+    "Erythropoietin is a potent inducer of FGF23 production, while inflammatory stimuli promote its cleavage, with knock-on effects on iron availability.",
+    "FGF23 regulates hematopoietic stem and progenitor cell mobilization, and marrow sinusoidal endothelial cells contribute to its production.",
+    "Beta-thalassemia serves as the model linking chronic anemia to bone pathology and stem-cell niche defects."
+   ],
+   "why": "Bone and marrow are one system: an endocrine axis that couples osteolineage cells, sinusoidal endothelium and HSPC behaviour is relevant to how you interpret the bone-proximal compartment.",
+   "doi": "10.1182/blood.2026034104"
   }
  },
  "digests": {
@@ -967,6 +1121,56 @@
     },
     {
      "pmid": "43053160",
+     "g": "o"
+    }
+   ]
+  },
+  "2026-12-07": {
+   "lede": "Eleven papers, led by spatial proteomics of pediatric bone marrow in aplastic anemia - the nearest neighbour to your own study design. Plus two stroma-to-blast dependencies with mouse data (PROCR/glutathione, taurine/TauT), genotype-stratified marrow immune phenotyping in low-risk MDS, and a label-uncertainty workflow worth borrowing before you link cell composition to outcome.",
+   "footer": "PubMed, entries 1-7 Dec 2026. Preprints are not peer reviewed.",
+   "items": [
+    {
+     "pmid": "43129036",
+     "g": "s"
+    },
+    {
+     "pmid": "43132033",
+     "g": "s"
+    },
+    {
+     "pmid": "43134268",
+     "g": "s"
+    },
+    {
+     "pmid": "43139703",
+     "g": "s"
+    },
+    {
+     "pmid": "43117483",
+     "g": "p"
+    },
+    {
+     "pmid": "43134251",
+     "g": "p"
+    },
+    {
+     "pmid": "43132894",
+     "g": "p"
+    },
+    {
+     "pmid": "43117830",
+     "g": "n"
+    },
+    {
+     "pmid": "43143179",
+     "g": "n"
+    },
+    {
+     "pmid": "43123844",
+     "g": "n"
+    },
+    {
+     "pmid": "43130393",
      "g": "o"
     }
    ]
